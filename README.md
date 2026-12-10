@@ -10,6 +10,7 @@ and optional Claude plugin wrappers for select skills.
 Install standalone skills directly from this repo with `playbooks`:
 
 ```bash
+npx playbooks add skill builtby-win/skills --skill orchestrate
 npx playbooks add skill builtby-win/skills --skill gaud-mode
 npx playbooks add skill builtby-win/skills --skill todo
 npx playbooks add skill builtby-win/skills --skill note
